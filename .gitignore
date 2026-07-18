@@ -1,0 +1,111 @@
+# If you prefer the allow list template instead of the deny list, see community template:
+# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
+#
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Code coverage profiles and other test artifacts
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+frontend/coverage/
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# env file
+.env
+
+# Editor/IDE
+# .idea/
+# .vscode/
+.pnpm-store/
+
+.claude/
+
+external-projects/
+
+input/
+bin/
+
+backend/server
+data/*.duckdb
+data/*.duckdb.wal
+
+# Embedded frontend build output
+backend/internal/frontend/dist/
+
+.DS_Store
+
+# Generated dependencies and build output excluded from the Organized Desktop import
+node_modules/
+node_modules_stale/
+.pnpm-store/
+.next/
+.nuxt/
+.svelte-kit/
+.angular/
+.turbo/
+.parcel-cache/
+.vite/
+.cache/
+coverage/
+.nyc_output/
+TestResults/
+.vs/
+obj/
+artifacts/
+dist/
+build/
+out/
+target/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.venv/
+venv/
+.gradle/
+.terraform/
+.serverless/
+.aws-sam/
+.expo/
+Pods/
+
+# Local secrets and runtime data excluded from publication
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+secrets.json
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
